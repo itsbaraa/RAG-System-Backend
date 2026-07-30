@@ -1,0 +1,8 @@
+haystack-ai
+weaviate-haystack
+google-genai-haystack
+sentence-transformers
+fastapi
+uvicorn
+pydantic
+python-dotenv
